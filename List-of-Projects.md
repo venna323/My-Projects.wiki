@@ -3,7 +3,6 @@
 <summary>
 Month
 </summary>
-[[Retained users by month|https://console.cloud.google.com/bigquery?sq=1090389558174:1448044a29ae41f1941f1739b854aff5]]
 <i>Measuring retained users by monthly basis:
 Outputs Pseudo ID's
 </i>
