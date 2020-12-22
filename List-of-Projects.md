@@ -45,8 +45,6 @@ WHERE activ_x.user_pseudo_id  IN (SELECT
 </pre> 
 </details>
 
-### Churned users
-
 <details>
 <summary>
 Rolling 30 days 
