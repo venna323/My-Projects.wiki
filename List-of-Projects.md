@@ -4,7 +4,7 @@
 Month
 </summary>
 <i>Measuring retained users by monthly basis:
-Outputs Pseudo ID's
+Outputs User Pseudo ID's
 </i>
 
 
@@ -48,7 +48,7 @@ Week
 </summary>
 
 <i>Measuring retained users by weekly basis:
-Outputs Pseudo ID's
+Outputs User Pseudo ID's
 </i>
 
 
@@ -92,10 +92,9 @@ where Active_X.user_pseudo_id in (select
 <summary>
 Day
 </summary>
-[[Retained users by Day|https://console.cloud.google.com/bigquery?sq=1090389558174:2271383635664bf28298e5eaaf69a668]]
 
 <i>Measuring retained users by daily basis:
-Outputs Pseudo ID's
+Outputs User Pseudo ID's
 </i>
 
 
