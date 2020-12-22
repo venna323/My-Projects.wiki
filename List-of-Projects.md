@@ -227,13 +227,14 @@ WHERE activ_x.user_pseudo_id  IN (SELECT
 
 ### Resurrected users
 <details>
-
+<summary>
+Month
+</summary>
 <i>Measuring resurrected users:
 Outputs User pseudo ID's for users in a month</i>
 
 
 Code:
-
 <pre>
 
 SELECT distinct user_pseudo_id
