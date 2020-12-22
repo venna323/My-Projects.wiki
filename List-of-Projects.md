@@ -49,7 +49,7 @@ WHERE activ_x.user_pseudo_id  IN (SELECT
 <summary>
 Rolling 30 days 
 </summary>
-<i>Measuring churned users between hardcoded dates:
+<i>Measuring churned users between Rolling days:
 Outputs Pseudo ID's
 </i>
 
