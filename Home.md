@@ -1,3 +1,3 @@
 
-Query Name | Desc | Query | Issue | Author |
--|-|-|-|-|
+Query Name | Description | Query Link | Author |
+-|-|-|-|
