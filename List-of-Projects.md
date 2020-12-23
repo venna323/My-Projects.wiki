@@ -317,7 +317,7 @@ WHERE  event_name='user_engagement'
 Monthly
 </summary>
 
-[Dashboard: Quick ratio#5](https://console.cloud.google.com/bigquery?sq=1090389558174:85e3a386b3b94bf090924478b5d83264)
+[Dashboard: Quick ratio](file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)
 <i>Quick ratio:
 Results in a month</i>
 
