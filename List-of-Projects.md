@@ -404,7 +404,8 @@ ORDER BY ID
 Weekly
 </summary>
 
-[Dashboard: Quick ratio#5](https://console.cloud.google.com/bigquery?sq=1090389558174:cd195cf9d75d44729e09a773396ed845)
+[Dashboard: Quick ratio](file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)
+
 <i>Quick ratio:
 Results in a Weekly</i>
 
