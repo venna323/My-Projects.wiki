@@ -268,3 +268,45 @@ WHERE  event_name='user_engagement'
 </pre>
 
 </details>  
+
+<details>
+<summary>
+Rolling days
+</summary>
+<i>Measuring resurrected users:
+Outputs User pseudo ID's for users in a rolling days</i>
+
+Code:
+<pre>
+SELECT distinct user_pseudo_id
+                              FROM 
+                                  `map-project-refactor.analytics_174510887.events_*` 
+                              where event_name ='user_engagement' and PARSE_DATE("%Y%m%d",event_date) between  DATE_ADD(CURRENT_DATE(), INTERVAL -90 DAY)  and DATE_ADD(CURRENT_DATE(), INTERVAL -61 DAY) and  user_pseudo_id in(SELECT distinct user_pseudo_id
+                              FROM 
+                                  `map-project-refactor.analytics_174510887.events_*` 
+                              where event_name ='first_open' and PARSE_DATE("%Y%m%d",event_date) between  DATE_ADD(CURRENT_DATE(), INTERVAL -90 DAY)  and DATE_ADD(CURRENT_DATE(), INTERVAL -61 DAY)) 
+                                
+                              
+and user_pseudo_id in( SELECT 
+ user_pseudo_id
+FROM 
+     `map-project-refactor.analytics_174510887.events_*` temp1
+WHERE  event_name<>'user_engagement'
+        and PARSE_DATE("%Y%m%d",event_date) between DATE_ADD(CURRENT_DATE(), INTERVAL -60 DAY)  and DATE_ADD(CURRENT_DATE(), INTERVAL -31 DAY) and not exists( SELECT 
+ user_pseudo_id
+FROM 
+     `map-project-refactor.analytics_174510887.events_*` temp2
+WHERE  temp1.user_pseudo_id=temp2.user_pseudo_id and  event_name='user_engagement'
+        and PARSE_DATE("%Y%m%d",event_date) between DATE_ADD(CURRENT_DATE(), INTERVAL -60 DAY)  and DATE_ADD(CURRENT_DATE(), INTERVAL -31 DAY) )     
+ 
+and user_pseudo_id in(SELECT 
+user_pseudo_id
+FROM 
+     `map-project-refactor.analytics_174510887.events_*` 
+WHERE  event_name='user_engagement'
+        and  PARSE_DATE("%Y%m%d",event_date) >= DATE_ADD(CURRENT_DATE(), INTERVAL -30 DAY)  ))  
+        
+
+</pre>
+
+</details>  
