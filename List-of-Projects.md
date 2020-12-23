@@ -317,10 +317,7 @@ WHERE  event_name='user_engagement'
 Monthly
 </summary>
 
-[Dashboard: Quick ratio](file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)
-<i>Quick ratio:
-Results in a month</i>
-
+<i>Dashboard: Quick ratio link: **file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)**</i>
 
 Code:
 
@@ -404,11 +401,7 @@ ORDER BY ID
 Weekly
 </summary>
 
-[Dashboard: Quick ratio](file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)
-
-<i>Quick ratio:
-Results in a Weekly</i>
-
+<i>Dashboard: Quick ratio link: **file:///C:/Users/Venee/OneDrive/DashBoards/Task_5__Quick_Ratio(Automated).pdf)**</i>
 
 Code:
 
