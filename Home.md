@@ -1,7 +1,7 @@
 
 Query Name | Description | Query Link | Author |
 -|-|-|-|
-New users|A New user is a user who did signup. The query finds User-pseudo-ID between hardcoded dates for the Month.|[Query Link](https://github.com/venna323/My-Projects/wiki/List-of-Projects#new-users)|Vennala|
+New users|A New user is a user who did signup. The query finds User-pseudo-ID between hardcoded dates for the Month.|[Query Link](https://github.com/venna323/My-Projects/wiki/New-User#new-users)|Vennala|
 Retained users|A retained user is a user that continuously uses the app after signup. The query finds User-pseudo-ID's between hardcoded dates, Monthly, Week, daily.|[Query Link](https://github.com/venna323/My-Projects/wiki/Retained#retained-users)|Vennala|
 Churned users | A churned user(Inactive Users)  who were once active or signed up, then became inactive for a period of time. Query finds User pseudo ID's between hardcoded dates |[Query Link](https://github.com/venna323/My-Projects/wiki/Churned#churned-users)|Vennala|
 Resurrected users|A resurrected user is a user who were once active or signed up, then became inactive for a period of time, and then became active again|[Query Link](https://github.com/venna323/My-Projects/wiki/Resurrected#resurrected-users)|Vennala|
